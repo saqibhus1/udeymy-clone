@@ -1,0 +1,322 @@
+
+*{
+   margin: 0;
+   padding: 0;
+   color: #2a2b2f;
+}
+.navbar{
+   display: flex;
+   margin-top: 10px;
+   justify-content: space-evenly;
+}
+.udemy{
+   font-size: 2rem;
+   font-weight: bold;
+   background-color: #ffffff;
+
+}
+.explore{
+   margin-top: 11px;
+   margin-left: 5px;
+   color: #2a2b2f;
+}
+
+.search-bar{
+   margin-top: 11px;
+   margin-left: 5px;
+   height: 20px;
+   width:600px;
+   border: 2px solid  #414246;
+  border-radius: 12px;
+}
+.logo{
+   margin-top: 1px;
+   font-size: 18px;
+   color:  #414246;
+}
+.circle-2{
+
+   height: 50px;
+   width: 50px;
+   background-color: #2a2b2f;
+   border-radius: 50%;
+   color: white;
+   margin-top: 2px;
+
+}
+
+.sh{
+   display: flex;
+   margin-top: 25%;
+   justify-content: center;
+   align-items: center;
+   color: white;
+}
+ .my-learning{
+   margin-top: 11px;
+   margin-left: 5px;
+
+ }
+
+ .heart{
+         margin-top: 11px;
+         margin-left: 5px;
+ }
+
+ .cart{
+            margin-top: 11px;
+         margin-left: 5px;
+ }
+
+ .bell{
+          margin-top: 11px;
+         margin-left: 5px;
+ }
+
+.nav-2{
+   height: 50px;
+   margin-top: 5px;
+   border: #2a2b2f solid 1px;
+   display: flex;
+   justify-content: space-evenly;
+}
+
+.navbar-2{
+   margin-top: 15px;
+   
+}
+
+.circle{
+   height: 80px;
+   width: 80px;
+   background-color: #2a2b2f;
+   border-radius: 50%;
+   margin-left: 100px;
+   margin-top: 30px;
+
+}
+.middle{
+   justify-content:left;
+}
+
+.welcome{
+   margin-left: 105px;
+   width: 250px;
+   /* display: flex; */
+   font-size: 20px;
+   font-weight: bold;
+}
+
+.occupation{
+   width: 300px;
+}
+
+.occu{
+   margin-left: 105px;
+   width: 400px;
+   margin-top: 10px;
+   color: blue;
+}
+
+.background{
+   height: 400px;
+   width: 90%;
+   margin-left: 70px;
+   margin-top: 50px;
+   background-image: url("udemy.jpg");
+   background-size: cover;
+   display: flex;
+   flex-direction: column;
+
+}
+
+.background-2{
+   height: 150px;
+   width:300px;
+   margin-left: 200px;
+   margin-top: 80px;
+   display: flex;
+   flex-direction: column;
+   background-color: aliceblue;
+}
+
+.parah{
+   font-size:30px;
+   font-weight: 700;
+   margin-left: 20px;
+}
+
+.parah-2{
+   margin-top: 5px;
+   margin-left: 10px;
+}
+
+.head{
+   margin-top: 50px;
+   margin-left: 100px;
+}
+
+.Recommended{
+   margin-top: 10px;
+   font-size: 25px;
+   font-weight: 500;
+}
+
+.main{
+   display: flex;
+   justify-content: space-evenly;
+   height: 600px;
+   flex-wrap: wrap;
+  
+}
+
+.background-11{
+   margin-top: 20px;
+   margin-left: 25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-1.jpg");
+   background-size: cover;
+
+}
+
+.background-22{
+   margin-top: 20px;
+   margin-left: 25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-2.jpg");
+   background-size: cover;
+
+}
+
+.background-33{
+   margin-top: 20px;
+   margin-left: 25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-3.jpg");
+   background-size: cover;
+
+}
+
+.background-44{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-7.jpg");
+   background-size: cover;
+
+}
+
+.background-12{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("backgrounf-6.jpg");
+   background-size: cover;
+
+}.background-13{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("backgroung-4.jpg");
+   background-size: cover;
+
+}.background-14{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("backgroung-5.jpg");
+   background-size: cover;
+
+}.background-15{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+  background-image: url("background-1.jpg");
+  background-size: cover;
+
+}
+
+.background-16{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-2.jpg");
+   background-size: cover;
+
+}
+
+.background-17{
+   margin-top: 20px;
+   margin-left:25px;
+   height: 200px;
+   width: 250px;
+   background-image: url("background-4.jpg");
+   background-size: cover;
+
+}
+.footer{
+   background-color: #414246;
+   height: 250px;
+}
+
+.footer-1{
+   height: 80px;
+   border: 0.5px solid white;
+   background-color: #414246;
+}
+
+.foot-parah{
+   margin-top: 25px;
+   margin-left:15px;
+   font-size: 1.2rem;
+   margin-left: 5px;
+   color: white;
+   font-weight: 400;
+}
+
+.foot-parah-2{
+   color: white;
+   margin-top: 2px;
+   margin-left:8px;
+}
+
+.footer-2{
+   height: 70px;
+   color: white;
+   border: #ffffff 0.5px solid;
+   display: flex;
+   align-items: center;
+
+}
+
+.footter2-p1{
+   margin-left: 10px;
+   font-size: 1rem;
+   color: white;
+}
+.anything{
+   display: flex;
+   justify-content: right;
+   color: white;
+}
+.footer2-p2{
+   color: white;
+  margin-left: 550px;
+  
+
+}
+
+.footer2-p3{
+   color: white;
+   margin-left: 60px;
+}
+
